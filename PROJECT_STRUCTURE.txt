@@ -1,0 +1,27 @@
+CatSkinAI_Flutter_Starter_RealDesign/
+├─ lib/
+│  ├─ main.dart
+│  ├─ theme/app_theme.dart
+│  ├─ data/disease_data.dart
+│  ├─ models/
+│  │  ├─ prediction_result.dart
+│  │  └─ history_item.dart
+│  ├─ services/
+│  │  ├─ classifier_service.dart
+│  │  └─ history_service.dart
+│  ├─ widgets/brand_widgets.dart
+│  └─ screens/
+│     ├─ splash_screen.dart
+│     ├─ main_shell.dart
+│     ├─ home_screen.dart
+│     ├─ camera_screen.dart
+│     ├─ result_screen.dart
+│     ├─ disease_detail_screen.dart
+│     ├─ history_screen.dart
+│     ├─ about_screen.dart
+│     └─ error_screen.dart
+├─ assets/models/
+├─ assets/images/
+├─ design_reference/
+├─ pubspec.yaml
+└─ README_SETUP.md
